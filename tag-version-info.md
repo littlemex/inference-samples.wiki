@@ -1,0 +1,1 @@
+- v0.0.2: Model ServerがEC2上で動く状態
